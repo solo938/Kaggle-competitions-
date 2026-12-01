@@ -61,3 +61,6 @@ credit-card-fraud/
 
 *Part of my [Kaggle Competitions](https://github.com/solo938/Kaggle-competitions-) repository.*
 
+## Leaderboard Screenshot
+
+![Kaggle Leaderboard Ranking and Score](r.png)
